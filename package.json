@@ -1,0 +1,40 @@
+{
+  "name": "codebrief",
+  "version": "1.0.0",
+  "description": "Instant codebase intelligence. Zero dependencies. One command to understand any project.",
+  "type": "module",
+  "bin": {
+    "codebrief": "./bin/codebrief.js"
+  },
+  "main": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "codebase",
+    "analysis",
+    "intelligence",
+    "developer-tools",
+    "cli",
+    "code-analysis",
+    "project-scanner",
+    "repository",
+    "zero-dependencies"
+  ],
+  "author": "dev-sudeep018",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dev-sudeep018/codebrief.git"
+  },
+  "homepage": "https://github.com/dev-sudeep018/codebrief#readme",
+  "bugs": {
+    "url": "https://github.com/dev-sudeep018/codebrief/issues"
+  }
+}
